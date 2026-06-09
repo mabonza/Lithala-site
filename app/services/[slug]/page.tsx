@@ -126,7 +126,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                       Request Consultation <ArrowRight size={16} />
                     </Link>
                     <a
-                      href="tel:+27111234567"
+                      href="tel:+27824214001"
                       className="inline-flex items-center gap-2 border border-white/30 text-white px-6 py-3 rounded-xl hover:bg-white/10 transition-colors"
                     >
                       <Phone size={16} /> Call Us Now

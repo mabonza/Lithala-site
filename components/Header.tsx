@@ -67,9 +67,9 @@ export function Header() {
         <div className="max-w-7xl mx-auto flex justify-between items-center">
           <span>South Africa&apos;s Trusted HSE & Environmental Consultancy</span>
           <div className="flex items-center gap-4">
-            <a href="tel:+27111234567" className="flex items-center gap-1 hover:text-teal-200 transition-colors">
+            <a href="tel:+27824214001" className="flex items-center gap-1 hover:text-teal-200 transition-colors">
               <Phone size={12} />
-              +27 (0) 11 XXX XXXX
+              +27 (0) 82 421 4001
             </a>
             <a href="mailto:info@lithala.com" className="hover:text-teal-200 transition-colors">
               info@lithala.com

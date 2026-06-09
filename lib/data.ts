@@ -393,10 +393,10 @@ export const companyInfo = {
   tagline: "Creating Safer, Efficient & Sustainable Workplaces",
   description:
     "South Africa's trusted HSE, environmental, ISO, and operational excellence consultancy. We help organisations protect their people, assets, and future.",
-  phone: "+27 (0) 11 XXX XXXX",
+  phone: "+27 (0) 82 421 4001",
   email: "info@lithala.com",
   address: "Johannesburg, Gauteng, South Africa",
-  whatsapp: "+27XXXXXXXXX",
+  whatsapp: "+27824214001",
   linkedin: "https://linkedin.com/company/lithala-services",
   founded: "2009",
   registration: "Reg No: XXXXXXXX",
